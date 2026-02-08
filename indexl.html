@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Python Turtle Presentation</title>
+
+<style>
+    .slide-img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    overflow: hidden;
+}
+
+.slide {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    padding: 80px;
+    box-sizing: border-box;
+    color: white;
+}
+
+.slide.active {
+    display: block;
+    animation: fade 0.6s;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+@keyframes spin360 {
+    from {
+        transform: rotate(0deg) scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: rotate(360deg) scale(1);
+        opacity: 1;
+    }
+}
+
+.slide.active {
+    display: block;
+    animation: spin360 0.8s ease;
+}
+
+
+.card {
+    background: rgba(0,0,0,0.55);
+    border-radius: 25px;
+    padding: 40px;
+    max-width: 900px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+h1 {
+    font-size: 48px;
+    color: #5ddcff;
+}
+
+h2 {
+    font-size: 36px;
+    color: #5ddcff;
+}
+
+p, li {
+    font-size: 22px;
+    line-height: 1.7;
+}
+
+code {
+    background: #111;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: #00eaff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active">
+    <div class="card">
+        
+        <h1>Python Turtle Drawing</h1>
+        <p>การวาดหุ่นยนต์ Gundam ด้วยภาษา Python</p>
+        <p>ใช้ไลบรารี Turtle ในการวาดรูปจากโค้ด</p>
+         <img src="tae.jpg"style="width: 400px;height: 300px;">
+    </div>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+    <div class="card">
+        
+    <img 
+    src="import.png" 
+    style="width: 500px;height: 300px;"
+    >
+
+        <h2>Python Turtle คืออะไร</h2>
+        <p>
+            Turtle เป็นไลบรารีของภาษา Python  
+            ใช้สำหรับวาดรูปโดยการสั่งให้ “เต่า” เดินไปตามตำแหน่งต่าง ๆ
+        </p>
+        <ul>
+            <li>ใช้สอนพื้นฐานการเขียนโปรแกรม</li>
+            <li>เข้าใจง่าย เห็นผลลัพธ์ทันที</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+    <div class="card">
+        <img src="def.png" style="width: 500px;height: 300px;">
+
+        <h2>def คืออะไร</h2>
+        <p>
+            <code>def</code> ใช้สำหรับสร้างฟังก์ชัน  
+            หรือคำสั่งใหม่ที่เราออกแบบเอง
+        </p>
+        <p>
+            เหตุผลที่ต้องใช้ <code>def</code>
+        </p>
+        <ul>
+            <li>ทำให้โค้ดเป็นระเบียบ</li>
+            <li>ไม่ต้องเขียนโค้ดซ้ำหลายรอบ</li>
+            <li>เรียกใช้งานได้ง่าย</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 4 -->
+<div class="slide">
+    <div class="card">
+         <img src="defmove.png" style="width: 500px;height: 250px;">
+        <h2>def move(x, y)</h2>
+        <p>
+            ฟังก์ชันนี้ใช้ย้ายปากกาไปยังตำแหน่งที่ต้องการ  
+            โดยไม่ลากเส้น
+        </p>
+        <p>
+            <code>x</code> คือ ตำแหน่งแนวนอน  
+            <code>y</code> คือ ตำแหน่งแนวตั้ง
+        </p>
+        <p>
+            ใช้ก่อนเริ่มวาดรูปทุกครั้ง
+        </p>
+    </div>
+</div>
+
+<!-- Slide 5 -->
+<div class="slide">
+    <div class="card">
+         <img src="polygon.png" style="width: 500px;height: 200px;">
+        <h2>polygon</h2>
+        <p>
+            <code>polygon</code> เป็นฟังก์ชันที่สร้างขึ้นเอง 
+            เพื่อวาดรูปหลายเหลี่ยม
+        </p>
+        <ul>
+            <li>รับค่าพิกัดหลายจุด</li>
+            <li>กำหนดสีของรูป</li>
+            <li>ใช้วาดหัว แขน ขา ลำตัว</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 6 -->
+<div class="slide">
+    <div class="card">
+        <img src="goto.png" style="width: 500px;height: 200px;">
+        <h2>ทำไมต้องpolygon</h2>
+        <p>
+            การวาดหุ่นยนต์ต้องใช้รูปทรงหลายเหลี่ยมจำนวนมาก  
+            เช่น สี่เหลี่ยม ห้าเหลี่ยม
+        </p>
+        <p>
+            polygon ช่วยให้วาดได้ง่าย  
+            แค่กำหนดจุดและสีไม่ต้องพิมพ์gotoหลายบรรทัด
+
+        </p>
+    </div>
+</div>
+
+<!-- Slide 7 -->
+<div class="slide">
+    <div class="card">
+        <h2>การแบ่งโค้ดเป็นส่วน ๆ</h2>
+        <ul>
+            <li>HEAD – วาดหัว</li>
+            <li>CHEST – วาดลำตัว</li>
+            <li>ARMS – วาดแขน</li>
+            <li>LEGS – วาดขา</li>
+            <li>V-FIN – เสาอากาศ</li>
+        </ul>
+        <p>
+            ทำให้อ่านง่าย และแก้ไขได้สะดวก
+        </p>
+    </div>
+</div>
+<!--Slide 8-->
+<div class="slide">
+    <div class="card">
+        <h2>ปัญหาที่พบ</h2>
+        <p>
+            ปัญหาที่พบระหว่างการทำงานคือการที่โค้ดerror แต่มันก็ไม่ใช่ปัญหาที่ใหญ่มาก
+            เพราะคนเขียนเก่ง
+            <img src="100416.jpg" style="width: 200;height: 400px;">
+        
+        
+    </p>
+    </div>
+</div>
+<!-- Slide 11 -->
+<div class="slide">
+    <div class="card">
+      <h2>เปรียบเทียบความเท่</h2>
+      <img src="43475.jpg" style="width: 400px;height: 300px;">
+      <img src="handsome.png" style="width: 400px;height:300px;">
+    </div>
+    </div>
+
+<!-- Slide 9 -->
+<div class="slide">
+    <div class="card">
+        <h2>สรุป</h2>
+        <p>
+            งานนี้แสดงให้เห็นว่า  
+            ภาษา Python สามารถใช้สร้างงานกราฟิกได้
+        </p>
+        <p>
+           และช่วยฝึกการเขียนโค้ดอย่างเป็นระบบ
+        </p>
+        <p style="color:#5ddcff;">Thank you สาธุ99 🙏</p>
+        <img
+        src="m09.jpg"
+        style="width: 500px;height: 400px;"
+        >
+    </p>
+    </div>
+
+</div>
+<!-- Slide 10 -->
+<div class="slide">
+    <div class="card">
+        <h2>ผู้จัดทำ</h2>
+        <p>
+            เด็กชาย ไกรวิชญ์ จันทร์สอน เลขที่2<br>
+เด็กชาย ชนสิษฎ์ รัศมี เลขที่3 <br>
+เด็กชาย ณภัทร จตุรภัทรรักษ์ เลขที่5<br>
+เด็กชาย ภัทรธร วันทากูล เลขที่11<br>
+เด็กชาย วชิรวิทย์ เครือโสม เลขที่13<br>
+<img src="group.jpg" style="width: 500px;height: 400px;">
+
+        </p>
+        </div>
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function showSlide(i) {
+  slides.forEach(s => s.classList.remove("active"));
+  slides[i].classList.add("active");
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowRight") index = (index + 1) % slides.length;
+  if (e.key === "ArrowLeft") index = (index - 1 + slides.length) % slides.length;
+  showSlide(index);
+});
+
+//
+document.addEventListener("click", () => {
+  index = (index + 1) % slides.length;
+  showSlide(index);
+});
+</script>
